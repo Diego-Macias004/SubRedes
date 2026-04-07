@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Subredes IP</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calculadora de Subredes IP</h1>
+            <p class="subtitle">Divide tu red en subredes de manera facil y rapida</p>
+        </header>
+        
+        <div class="calculator">
+            <div class="input-panel">
+                <div class="info-box">
+                    <p>
+                        Esta herramienta calcula subredes para direcciones IP de clase A, B o C. Introduce una dirección IP y el número de subredes 
+                        requeridas.
+                    </p>
+                </div>
+
+                <div class="form-group">
+                    <label for="ip">Direccion IP:</label>
+                    <input type="text" id="ip" placeholder="Ej: 192.168.1.0" value="192.168.1.0">
+                </div>
+
+                <div class="form-group">
+                    <label for="subnets">Numero de subredes:</label>
+                    <input type="number" id="subnets" min="1" max="65536" placeholder="Ej: 5" value="5">
+                </div>
+
+                <div class="form-group">
+                    <label for="maxGen">Modo de calculo:</label>
+                    <select id="maxGen">
+                        <option value="generate">Generar tabla de subredes</option>
+                        <option value="count">Solo mostrar informacion</option>
+                    </select>
+                </div>
+
+                <button id="calc">Calcular Subredes</button>
+            </div>
+
+            <div class="result-panel">
+                <h2>Resultados</h2>
+                <div id="result" class="result">
+                    <p>Introduce los datos y haz clic en "Calcular Subredes" para ver los resultados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
